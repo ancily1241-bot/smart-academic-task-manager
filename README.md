@@ -1,46 +1,59 @@
 # Smart Academic Task Manager
 
-Smart Academic Task Manager is a Python project developed to help students plan their studies and keep track of their academic tasks. It allows users to organise tasks, set deadlines and check their study progress.
+Smart Academic Task Manager is a Python-based application designed to help students organise their academic work, plan study sessions and monitor their progress. It allows users to manage tasks, set deadlines, assign priorities and keep track of the time spent studying.
 
-The application has two versions: a command-line version and a GUI version developed using Tkinter.
+The project provides two versions of the application:
+- A command-line interface (CLI).
+- A graphical user interface (GUI) developed using Tkinter.
 
 ## Main Features
 
-The application includes the following features:
+The application provides the following features:
 
-. Add new study tasks and update or delete existing ones.
-. Set the subject, deadline, priority and estimated study hours for each task.
-. Search for tasks and arrange them in different orders.
-. Record the number of hours spent studying.
-. Create daily study plans based on task deadlines and priorities.
-. Compare two scheduling methods.
-. View study progress and completed tasks.
-. Undo the most recent changes.
-. Save task details and load them again using JSON files.
-. Export task information and study plans to CSV files.
+- Add new study tasks and update or delete existing ones.
+- Set subjects, deadlines, priorities and estimated study hours.
+- Search for tasks and sort them in different orders.
+- Record the number of hours spent studying.
+- Generate daily study plans based on task deadlines and priorities.
+- Compare two scheduling methods.
+- Monitor study progress and completed tasks.
+- Undo recent changes.
+- Save and load task information using JSON files.
+- Export task details and study plans to CSV files.
 
-## Project Files
+## Project Structure
 
-The project is organised into separate Python files:
+The project is organised into the following files and folders:
 
-- `cli_app.py` – Contains the command-line version of the application.
-- `gui_app.py` – Contains the graphical version built with Tkinter.
-- `planner_core.py` – Contains the main functions and shared logic used by both versions.
-- `tests/` – Contains the testing and code-checking scripts.
+| File/Folder | Description |
+|---|---|
+| `cli_app.py` | Command-line version of the application. |
+| `gui_app.py` | Graphical interface developed using Tkinter. |
+| `planner_core.py` | Shared application logic, including task management, validation, sorting and scheduling. |
+| `tests/` | Contains unit tests and code-checking scripts. |
+| `.gitignore` | Specifies files and folders that should not be tracked by Git. |
 
 ## Requirements
 
-To run this project, you need:
+The application requires:
 
-- Python 3.9 or a later version.
+- Python 3.9 or later.
 - Tkinter for the graphical interface.
 - No additional third-party Python packages are required.
 
+## Installation and Setup
+
+1. Download or clone the repository.
+2. Open the project folder in a terminal.
+3. Check that Python is installed by running:
+
+```bash
+python --version
+```
+
 ## Running the Application
 
-Download or clone the repository and open the project folder in the terminal.
-
-**Command-line version**
+### Command-Line Version
 
 Run the following command:
 
@@ -48,9 +61,9 @@ Run the following command:
 python cli_app.py
 ```
 
-**GUI version**
+### Graphical User Interface
 
-To open the graphical application, run:
+Run the following command:
 
 ```bash
 python gui_app.py
@@ -58,8 +71,12 @@ python gui_app.py
 
 ## Data Storage
 
-Task details are stored in JSON files, so the information can be loaded again when the application is used. The application also allows users to export task details and study plans in CSV format.
+Task information is stored in JSON files, allowing users to save and load their study tasks. The application also supports exporting task information and study plans into CSV files for further use.
+
+## Testing
+
+The project includes a `tests/` folder containing unit tests and code-checking scripts. These are used to check the main application functionality and maintain code quality.
 
 ## GenAI Acknowledgement
 
-ChatGPT was used to assist with organising this README file. The content was checked and adjusted for the project before being added to the repository.
+ChatGPT was used to assist with organising and improving the documentation in this README file. The content was reviewed and adjusted to reflect the project.
