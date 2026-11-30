@@ -2,7 +2,7 @@
 
 Smart Academic Task Manager is a Python-based application designed to help students organise their academic work, plan study sessions and monitor their progress. It allows users to manage tasks, set deadlines, assign priorities and keep track of the time spent studying.
 
-The project provides two versions of the application:
+The application has two versions:
 - A command-line interface (CLI).
 - A graphical user interface (GUI) developed using Tkinter.
 
@@ -55,15 +55,11 @@ python --version
 
 ### Command-Line Version
 
-Run the following command:
-
 ```bash
 python cli_app.py
 ```
 
 ### Graphical User Interface
-
-Run the following command:
 
 ```bash
 python gui_app.py
@@ -71,7 +67,7 @@ python gui_app.py
 
 ## Data Storage
 
-Task information is stored in JSON files, allowing users to save and load their study tasks. The application also supports exporting task information and study plans into CSV files for further use.
+Task information is stored in JSON files, allowing users to save and load their study tasks. The application also supports exporting task information and study plans into CSV files.
 
 ## Testing
 
