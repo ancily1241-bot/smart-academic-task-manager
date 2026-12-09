@@ -75,4 +75,5 @@ The project includes a `tests/` folder containing unit tests and code-checking s
 
 ## GenAI Acknowledgement
 
-ChatGPT was used to assist with organising and improving the documentation in this README file. The content was reviewed and adjusted to reflect the project.
+-  I acknowledge the use of Claude (Anthropic) as a GenAI-assisted reviewer during the development of this project to provide feedback and suggestions for improvement. All core application code, design decisions, and final content were reviewed, written, and verified by me in line with the assessment guidelines.
+- I acknowledge the use of ChatGPT (OpenAI) for GenAI co-creation and assistance with Git and GitHub workflow tasks while setting up and maintaining this repository. All repository changes and commits were reviewed and verified by me.
